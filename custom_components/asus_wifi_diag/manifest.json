@@ -1,0 +1,11 @@
+{
+  "domain": "asus_wifi_diag",
+  "name": "ASUS WiFi Diagnostics",
+  "codeowners": ["@renierm26"],
+  "config_flow": true,
+  "documentation": "https://example.invalid/asus_wifi_diag",
+  "iot_class": "local_polling",
+  "loggers": ["asyncssh"],
+  "requirements": ["asyncssh==2.21.0"],
+  "version": "0.1.0"
+}

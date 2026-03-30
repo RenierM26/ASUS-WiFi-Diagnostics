@@ -1,0 +1,81 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ASUS WiFi Diagnostics",
+        "description": "Add your first ASUS access point.",
+        "data": {
+          "name": "Access point name",
+          "host": "IP address",
+          "username": "Username",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Authentication failed. Check the username/password.",
+      "cannot_connect": "Failed to connect to the router.",
+      "unknown": "Unexpected error."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "ASUS WiFi Diagnostics options",
+        "description": "Choose what you want to change.",
+        "data": {
+          "action": "Action"
+        }
+      },
+      "add_device": {
+        "title": "Add access point",
+        "data": {
+          "name": "Access point name",
+          "host": "IP address",
+          "username": "Username",
+          "password": "Password"
+        }
+      },
+      "select_edit_device": {
+        "title": "Select access point to edit",
+        "data": {
+          "device_key": "Access point"
+        }
+      },
+      "edit_device": {
+        "title": "Edit access point",
+        "data": {
+          "name": "Access point name",
+          "host": "IP address",
+          "username": "Username",
+          "password": "Password"
+        }
+      },
+      "select_remove_device": {
+        "title": "Select access point to remove",
+        "data": {
+          "device_key": "Access point"
+        }
+      },
+      "confirm_remove_device": {
+        "title": "Remove access point",
+        "description": "Submit to confirm removal of the selected access point."
+      },
+      "general_settings": {
+        "title": "General settings",
+        "data": {
+          "scan_interval_minutes": "Scan interval (minutes)",
+          "hide_down_radios": "Hide down radios",
+          "utilization_threshold": "Utilization threshold (%)",
+          "interference_threshold": "Interference threshold (%)",
+          "client_load_threshold": "Client load threshold"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Authentication failed. Check the username/password.",
+      "cannot_connect": "Failed to connect to the router.",
+      "unknown": "Unexpected error."
+    }
+  }
+}

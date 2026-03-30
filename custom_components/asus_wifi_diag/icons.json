@@ -1,0 +1,24 @@
+{
+  "entity": {
+    "binary_sensor": {
+      "radio_down": {
+        "default": "mdi:access-point-off"
+      },
+      "high_utilization": {
+        "default": "mdi:speedometer-slow"
+      },
+      "high_interference": {
+        "default": "mdi:signal-distance-variant"
+      },
+      "high_client_load": {
+        "default": "mdi:account-group-outline"
+      },
+      "wifi_issue": {
+        "default": "mdi:alert-circle-outline"
+      },
+      "ap_wifi_issue": {
+        "default": "mdi:wifi-alert"
+      }
+    }
+  }
+}
